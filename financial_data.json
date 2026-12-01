@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-01T10:34:21.268432+03:00",
+  "lastUpdated": "2026-12-01T17:48:05.127913+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-11-25T11:48",
-  "sourceDataAgeDays": 5,
-  "sourceStale": true,
-  "usdKur": 50.8871,
-  "euroUsd": 1.091,
-  "eurKur": 55.5174,
-  "rateSource": "TCMB efektif satış (BanknoteSelling) 30.11.2026",
+  "sourceFileModified": "2026-12-01T10:05",
+  "sourceDataAgeDays": 0,
+  "sourceStale": false,
+  "usdKur": 50.9143,
+  "euroUsd": 1.0913,
+  "eurKur": 55.5636,
+  "rateSource": "TCMB efektif satış (BanknoteSelling) 01.12.2026",
   "receivables": {
-    "usd": 3929160.16,
-    "euroUsd": 54.55,
-    "tlUsd": 32577.89,
-    "total": 3961792.6
+    "usd": 3604994.3,
+    "euroUsd": 54.57,
+    "tlUsd": 29642.9,
+    "total": 3634691.77
   },
   "bank": {
-    "tlUsd": 421733.84,
-    "usd": 343636.63999999996,
-    "total": 765370.48
+    "tlUsd": 490588.47,
+    "usd": 2384466.52,
+    "total": 2875054.99
   },
   "checks": {
-    "tlUsd": 34193.34,
-    "total": 34193.34
+    "tlUsd": 34175.07,
+    "total": 34175.07
   },
-  "totalAssets": 4761356.43,
-  "payables": 2050694.29,
+  "totalAssets": 6543921.84,
+  "payables": 2113447.36,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -36,11 +36,11 @@
       }
     ]
   },
-  "totalLiabilities": 5050694.29,
-  "netPosition": -289337.86,
+  "totalLiabilities": 5113447.36,
+  "netPosition": 1430474.48,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
-    "appliedUsd": 678366.23,
+    "appliedUsd": 677904.3,
     "items": [
       {
         "name": "Gümüşdoğa $3M advance",
@@ -68,7 +68,7 @@
       },
       {
         "name": "IRMAK NAKLİYE / ZİRAATBANK kredi (vade 26.02.2027)",
-        "amountUsd": 864659.22,
+        "amountUsd": 864197.29,
         "type": "obligation",
         "countedBy": null
       },
@@ -80,22 +80,22 @@
       }
     ]
   },
-  "economicNet": -967704.09,
+  "economicNet": 752570.18,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 13007,
+        "amount": 10025,
         "currency": "TL",
-        "origAmount": 661867,
+        "origAmount": 510413,
         "note": ""
       },
       {
         "name": "AKERKO NAKLİYE",
-        "amount": 156056,
+        "amount": 84475,
         "currency": "USD",
-        "origAmount": 156056,
+        "origAmount": 84475,
         "note": ""
       }
     ]
@@ -104,13 +104,18 @@
     "feedPayableUsd": 2059875,
     "advanceUsd": 3000000,
     "customerCreditUsd": 0,
-    "receivableUsd": 3735339,
-    "netOwedToGumusdogaUsd": 1324536,
+    "receivableUsd": 3335339,
+    "netOwedToGumusdogaUsd": 1724536,
     "yemAlisRunningBalanceUsd": 6796675,
-    "tallyDiffUsd": 5472138,
+    "tallyDiffUsd": 5072138,
     "settlement": "in fish, not cash"
   },
   "topReceivables": [
+    {
+      "name": "POLİTEK İNŞ.AMB.GID.VE",
+      "amount": 151898,
+      "currency": "USD"
+    },
     {
       "name": "EVERTRUST FOODS",
       "amount": 146510,
@@ -119,11 +124,6 @@
     {
       "name": "HAI TRI",
       "amount": 139432,
-      "currency": "USD"
-    },
-    {
-      "name": "NAM SU",
-      "amount": 83279,
       "currency": "USD"
     }
   ],
