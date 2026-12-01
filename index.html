@@ -1181,32 +1181,32 @@ function saveFinancialInputs() {
 // Embedded financial data (from günlük rapor — updated by Claude)
 // This allows the dashboard to work when opened as file:// (no server needed)
 const EMBEDDED_FINANCIAL_DATA = {
-  "lastUpdated": "2026-11-30T09:29:54.818029+03:00",
+  "lastUpdated": "2026-12-01T10:34:21.268432+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
   "sourceFileModified": "2026-11-25T11:48",
-  "sourceDataAgeDays": 4,
+  "sourceDataAgeDays": 5,
   "sourceStale": true,
-  "usdKur": 50.7716,
-  "euroUsd": 1.0969,
-  "eurKur": 55.6892,
-  "rateSource": "TCMB efektif satış (BanknoteSelling) 27.11.2026",
+  "usdKur": 50.8871,
+  "euroUsd": 1.091,
+  "eurKur": 55.5174,
+  "rateSource": "TCMB efektif satış (BanknoteSelling) 30.11.2026",
   "receivables": {
     "usd": 3929160.16,
-    "euroUsd": 54.84,
-    "tlUsd": 32652.0,
-    "total": 3961867.0
+    "euroUsd": 54.55,
+    "tlUsd": 32577.89,
+    "total": 3961792.6
   },
   "bank": {
-    "tlUsd": 422693.24,
+    "tlUsd": 421733.84,
     "usd": 343636.63999999996,
-    "total": 766329.88
+    "total": 765370.48
   },
   "checks": {
-    "tlUsd": 34271.13,
-    "total": 34271.13
+    "tlUsd": 34193.34,
+    "total": 34193.34
   },
-  "totalAssets": 4762468.02,
-  "payables": 2050684.11,
+  "totalAssets": 4761356.43,
+  "payables": 2050694.29,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -1218,11 +1218,11 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "totalLiabilities": 5050684.11,
-  "netPosition": -288216.1,
+  "totalLiabilities": 5050694.29,
+  "netPosition": -289337.86,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
-    "appliedUsd": 680333.23,
+    "appliedUsd": 678366.23,
     "items": [
       {
         "name": "Gümüşdoğa $3M advance",
@@ -1250,7 +1250,7 @@ const EMBEDDED_FINANCIAL_DATA = {
       },
       {
         "name": "IRMAK NAKLİYE / ZİRAATBANK kredi (vade 26.02.2027)",
-        "amountUsd": 866626.22,
+        "amountUsd": 864659.22,
         "type": "obligation",
         "countedBy": null
       },
@@ -1262,13 +1262,13 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "economicNet": -968549.33,
+  "economicNet": -967704.09,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 13036,
+        "amount": 13007,
         "currency": "TL",
         "origAmount": 661867,
         "note": ""
