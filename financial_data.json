@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01T17:48:05.127913+03:00",
+  "lastUpdated": "2026-12-02T10:04:36.785088+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-01T10:05",
+  "sourceFileModified": "2026-12-02T09:53",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 50.9143,
@@ -9,21 +9,21 @@
   "eurKur": 55.5636,
   "rateSource": "TCMB efektif satış (BanknoteSelling) 01.12.2026",
   "receivables": {
-    "usd": 3604994.3,
+    "usd": 810482.33,
     "euroUsd": 54.57,
-    "tlUsd": 29642.9,
-    "total": 3634691.77
+    "tlUsd": 76497.9,
+    "total": 887034.8
   },
   "bank": {
-    "tlUsd": 490588.47,
-    "usd": 2384466.52,
-    "total": 2875054.99
+    "tlUsd": 472349.42,
+    "usd": 1884466.52,
+    "total": 2356815.94
   },
   "checks": {
-    "tlUsd": 34175.07,
-    "total": 34175.07
+    "tlUsd": 785.63,
+    "total": 785.63
   },
-  "totalAssets": 6543921.84,
+  "totalAssets": 3244636.37,
   "payables": 2113447.36,
   "customerAdvances": {
     "total": 3000000,
@@ -37,7 +37,7 @@
     ]
   },
   "totalLiabilities": 5113447.36,
-  "netPosition": 1430474.48,
+  "netPosition": -1868810.99,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 677904.3,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": 752570.18,
+  "economicNet": -2546715.28,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -93,9 +93,9 @@
       },
       {
         "name": "AKERKO NAKLİYE",
-        "amount": 84475,
+        "amount": 11554,
         "currency": "USD",
-        "origAmount": 84475,
+        "origAmount": 11554,
         "note": ""
       }
     ]
@@ -104,16 +104,16 @@
     "feedPayableUsd": 2059875,
     "advanceUsd": 3000000,
     "customerCreditUsd": 0,
-    "receivableUsd": 3335339,
-    "netOwedToGumusdogaUsd": 1724536,
+    "receivableUsd": 335339,
+    "netOwedToGumusdogaUsd": 4724536,
     "yemAlisRunningBalanceUsd": 6796675,
-    "tallyDiffUsd": 5072138,
+    "tallyDiffUsd": 2072138,
     "settlement": "in fish, not cash"
   },
   "topReceivables": [
     {
       "name": "POLİTEK İNŞ.AMB.GID.VE",
-      "amount": 151898,
+      "amount": 228576,
       "currency": "USD"
     },
     {
@@ -141,9 +141,9 @@
     },
     {
       "name": "ÖZBERK VETERİNER",
-      "amount": 2037200,
+      "amount": 1827100,
       "currency": null,
-      "origAmount": 2037200
+      "origAmount": 1827100
     }
   ],
   "_biomarKemalOffset": {
