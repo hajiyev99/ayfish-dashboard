@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-01T09:33:32.060601+03:00",
+  "lastUpdated": "2026-12-02T10:04:29.765049+03:00",
   "metric": "per10k",
   "metricLabel": "per 10,000 fish",
   "farms": {
     "etas": {
       "farm": "Elazig",
-      "date": "2026-11-30",
-      "total_fish": 1854821,
-      "total_kg": 648542,
-      "mortality": 12653,
-      "per10k": 68.22,
+      "date": "2026-12-01",
+      "total_fish": 1881665,
+      "total_kg": 648405,
+      "mortality": 8157,
+      "per10k": 43.35,
       "weightMeasuredPct": 0.0
     },
     "kark": {
       "farm": "Karkamis",
-      "date": "2026-11-30",
-      "total_fish": 670137,
-      "total_kg": 1624545,
-      "mortality": 354,
-      "per10k": 5.28,
-      "weightMeasuredPct": 97.7
+      "date": "2026-12-01",
+      "total_fish": 658738,
+      "total_kg": 1616656,
+      "mortality": 419,
+      "per10k": 6.36,
+      "weightMeasuredPct": 98.6
     }
   },
   "history": [
@@ -1402,59 +1402,70 @@
       "kark_mort": 354,
       "kark_fish": 670137,
       "kark_kg": 1624545
+    },
+    {
+      "date": "2026-12-01",
+      "etas_per10k": 43.35,
+      "etas_mort": 8157,
+      "etas_fish": 1881665,
+      "etas_kg": 648405,
+      "kark_per10k": 6.36,
+      "kark_mort": 419,
+      "kark_fish": 658738,
+      "kark_kg": 1616656
     }
   ],
   "systems": {
     "etas": [
       {
         "system": "ETAS 1",
-        "fish": 661185,
-        "mort": 9903,
-        "per10k": 149.78
+        "fish": 654925,
+        "mort": 6260,
+        "per10k": 95.58
       },
       {
         "system": "ETAS 2",
-        "fish": 194822,
-        "mort": 33,
-        "per10k": 1.69
+        "fish": 194781,
+        "mort": 41,
+        "per10k": 2.1
       },
       {
         "system": "ETAS 4",
-        "fish": 562339,
-        "mort": 2071,
-        "per10k": 36.83
+        "fish": 596047,
+        "mort": 1293,
+        "per10k": 21.69
       },
       {
         "system": "ETAS 5",
-        "fish": 436475,
-        "mort": 646,
-        "per10k": 14.8
+        "fish": 435912,
+        "mort": 563,
+        "per10k": 12.92
       }
     ],
     "kark": [
       {
         "system": "On sistem",
-        "fish": 270984,
-        "mort": 89,
-        "per10k": 3.28
+        "fish": 259924,
+        "mort": 80,
+        "per10k": 3.08
       },
       {
         "system": "Orta sistem",
-        "fish": 121299,
-        "mort": 106,
-        "per10k": 8.74
+        "fish": 121201,
+        "mort": 98,
+        "per10k": 8.09
       },
       {
         "system": "Mersin sistem",
-        "fish": 165694,
-        "mort": 91,
-        "per10k": 5.49
+        "fish": 165576,
+        "mort": 118,
+        "per10k": 7.13
       },
       {
         "system": "Incedere sistem",
-        "fish": 112160,
-        "mort": 68,
-        "per10k": 6.06
+        "fish": 112037,
+        "mort": 123,
+        "per10k": 10.98
       }
     ]
   },
@@ -1462,59 +1473,59 @@
     "etas": [
       {
         "bucket": "0-200g",
-        "mort": 11974,
-        "fish": 1223524,
-        "per10k": 97.86
+        "mort": 7553,
+        "fish": 1250972,
+        "per10k": 60.38
       },
       {
         "bucket": "200-500g",
-        "mort": 461,
-        "fish": 311576,
-        "per10k": 14.8
+        "mort": 402,
+        "fish": 311169,
+        "per10k": 12.92
       },
       {
         "bucket": "500-1000g",
-        "mort": 185,
-        "fish": 124899,
-        "per10k": 14.81
+        "mort": 161,
+        "fish": 124743,
+        "per10k": 12.91
       },
       {
         "bucket": "1500-2500g",
-        "mort": 29,
-        "fish": 168427,
-        "per10k": 1.72
+        "mort": 35,
+        "fish": 168390,
+        "per10k": 2.08
       },
       {
         "bucket": "2500-3500g",
-        "mort": 4,
-        "fish": 26395,
-        "per10k": 1.52
+        "mort": 6,
+        "fish": 26391,
+        "per10k": 2.27
       }
     ],
     "kark": [
       {
         "bucket": "0-200g",
         "mort": 0,
-        "fish": 8211,
+        "fish": 8205,
         "per10k": 0.0
       },
       {
         "bucket": "500-1000g",
-        "mort": 89,
-        "fish": 262773,
-        "per10k": 3.39
+        "mort": 80,
+        "fish": 251719,
+        "per10k": 3.18
       },
       {
         "bucket": "2500-3500g",
         "mort": 0,
-        "fish": 145350,
+        "fish": 145257,
         "per10k": 0.0
       },
       {
         "bucket": "3500g+",
-        "mort": 265,
-        "fish": 253803,
-        "per10k": 10.44
+        "mort": 339,
+        "fish": 253557,
+        "per10k": 13.37
       }
     ]
   }
