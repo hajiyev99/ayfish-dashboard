@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-03T11:12:19.319063+03:00",
+  "lastUpdated": "2026-12-03T12:07:20.562726+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-03T09:42",
+  "sourceFileModified": "2026-12-03T11:49",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 50.9355,
@@ -24,7 +24,7 @@
     "total": 785.31
   },
   "totalAssets": 2358706.75,
-  "payables": 2113154.99,
+  "payables": 2133954.99,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -36,8 +36,8 @@
       }
     ]
   },
-  "totalLiabilities": 5113154.99,
-  "netPosition": -2754448.24,
+  "totalLiabilities": 5133954.99,
+  "netPosition": -2775248.24,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 677544.61,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -3431992.85,
+  "economicNet": -3452792.85,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -154,8 +154,8 @@
     }
   ],
   "_biomarKemalOffset": {
-    "payUsd": 0,
+    "payUsd": 20800,
     "recUsd": 0,
-    "netUsd": 0
+    "netUsd": 20800
   }
 }
