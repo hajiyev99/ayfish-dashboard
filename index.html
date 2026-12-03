@@ -1181,32 +1181,32 @@ function saveFinancialInputs() {
 // Embedded financial data (from günlük rapor — updated by Claude)
 // This allows the dashboard to work when opened as file:// (no server needed)
 const EMBEDDED_FINANCIAL_DATA = {
-  "lastUpdated": "2026-12-02T10:04:36.785088+03:00",
+  "lastUpdated": "2026-12-03T11:12:19.319063+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-02T09:53",
+  "sourceFileModified": "2026-12-03T09:42",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
-  "usdKur": 50.9143,
-  "euroUsd": 1.0913,
-  "eurKur": 55.5636,
-  "rateSource": "TCMB efektif satış (BanknoteSelling) 01.12.2026",
+  "usdKur": 50.9355,
+  "euroUsd": 1.0862,
+  "eurKur": 55.3261,
+  "rateSource": "TCMB efektif satış (BanknoteSelling) 02.12.2026",
   "receivables": {
-    "usd": 810482.33,
-    "euroUsd": 54.57,
-    "tlUsd": 76497.9,
-    "total": 887034.8
+    "usd": 635482.33,
+    "euroUsd": 54.31,
+    "tlUsd": 76466.06,
+    "total": 712002.7
   },
   "bank": {
-    "tlUsd": 472349.42,
-    "usd": 1884466.52,
-    "total": 2356815.94
+    "tlUsd": 314415.58,
+    "usd": 1331503.17,
+    "total": 1645918.75
   },
   "checks": {
-    "tlUsd": 785.63,
-    "total": 785.63
+    "tlUsd": 785.31,
+    "total": 785.31
   },
-  "totalAssets": 3244636.37,
-  "payables": 2113447.36,
+  "totalAssets": 2358706.75,
+  "payables": 2113154.99,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -1218,11 +1218,11 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "totalLiabilities": 5113447.36,
-  "netPosition": -1868810.99,
+  "totalLiabilities": 5113154.99,
+  "netPosition": -2754448.24,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
-    "appliedUsd": 677904.3,
+    "appliedUsd": 677544.61,
     "items": [
       {
         "name": "Gümüşdoğa $3M advance",
@@ -1250,7 +1250,7 @@ const EMBEDDED_FINANCIAL_DATA = {
       },
       {
         "name": "IRMAK NAKLİYE / ZİRAATBANK kredi (vade 26.02.2027)",
-        "amountUsd": 864197.29,
+        "amountUsd": 863837.6,
         "type": "obligation",
         "countedBy": null
       },
@@ -1262,15 +1262,22 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "economicNet": -2546715.28,
+  "economicNet": -3431992.85,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 10025,
+        "amount": 10021,
         "currency": "TL",
         "origAmount": 510413,
+        "note": ""
+      },
+      {
+        "name": "UGA CAVIAR",
+        "amount": 174970,
+        "currency": "USD",
+        "origAmount": 174970,
         "note": ""
       },
       {
