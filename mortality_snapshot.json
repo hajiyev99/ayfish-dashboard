@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:33:05.594667+03:00",
+  "lastUpdated": "2026-12-04T17:28:34.234724+03:00",
   "metric": "per10k",
   "metricLabel": "per 10,000 fish",
   "farms": {
@@ -15,10 +15,10 @@
     "kark": {
       "farm": "Karkamis",
       "date": "2026-12-04",
-      "total_fish": 645568,
-      "total_kg": 1593598,
+      "total_fish": 642871,
+      "total_kg": 1591980,
       "mortality": 346,
-      "per10k": 5.36,
+      "per10k": 5.38,
       "weightMeasuredPct": 77.7
     }
   },
@@ -1434,10 +1434,10 @@
     },
     {
       "date": "2026-12-04",
-      "kark_per10k": 5.36,
+      "kark_per10k": 5.38,
       "kark_mort": 346,
-      "kark_fish": 645568,
-      "kark_kg": 1593598
+      "kark_fish": 642871,
+      "kark_kg": 1591980
     }
   ],
   "systems": {
@@ -1470,9 +1470,9 @@
     "kark": [
       {
         "system": "On sistem",
-        "fish": 251394,
+        "fish": 248697,
         "mort": 140,
-        "per10k": 5.57
+        "per10k": 5.63
       },
       {
         "system": "Orta sistem",
@@ -1537,8 +1537,8 @@
       {
         "bucket": "500-1000g",
         "mort": 137,
-        "fish": 243199,
-        "per10k": 5.63
+        "fish": 240502,
+        "per10k": 5.7
       },
       {
         "bucket": "2500-3500g",
