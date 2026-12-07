@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-06T09:06:03.527759+03:00",
+  "lastUpdated": "2026-12-07T09:04:43.391164+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-04T14:40",
-  "sourceDataAgeDays": 1,
+  "sourceFileModified": "2026-12-07T09:04",
+  "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 50.9763,
   "euroUsd": 1.0802,
   "eurKur": 55.0663,
   "rateSource": "TCMB efektif satış (BanknoteSelling) 04.12.2026",
   "receivables": {
-    "usd": 3866175.93,
+    "usd": 3669179.61,
     "euroUsd": 54.01,
     "tlUsd": 84111.14,
-    "total": 3950341.08
+    "total": 3753344.76
   },
   "bank": {
     "tlUsd": 183872.5,
@@ -23,8 +23,8 @@
     "tlUsd": 784.68,
     "total": 784.68
   },
-  "totalAssets": 5466501.43,
-  "payables": 2177469.73,
+  "totalAssets": 5269505.11,
+  "payables": 2115356.31,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -36,8 +36,8 @@
       }
     ]
   },
-  "totalLiabilities": 5177469.73,
-  "netPosition": 289031.7,
+  "totalLiabilities": 5115356.31,
+  "netPosition": 154148.79,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 676853.22,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -387821.52,
+  "economicNet": -522704.42,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -113,17 +113,17 @@
   "topReceivables": [
     {
       "name": "POLİTEK İNŞ.AMB.GID.VE",
-      "amount": 376267,
-      "currency": "USD"
-    },
-    {
-      "name": "TK FİSH",
-      "amount": 197033,
+      "amount": 300673,
       "currency": "USD"
     },
     {
       "name": "EVERTRUST FOODS",
       "amount": 146510,
+      "currency": "USD"
+    },
+    {
+      "name": "HAI TRI",
+      "amount": 139432,
       "currency": "USD"
     }
   ],
