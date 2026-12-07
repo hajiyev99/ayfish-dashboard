@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T11:04:48.036910+03:00",
+  "lastUpdated": "2026-12-07T11:09:55.633205+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-07T09:52",
+  "sourceFileModified": "2026-12-07T11:07",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 50.9763,
@@ -11,8 +11,8 @@
   "receivables": {
     "usd": 3669179.61,
     "euroUsd": 54.01,
-    "tlUsd": 77420.25,
-    "total": 3746653.87
+    "tlUsd": 73496.85,
+    "total": 3742730.48
   },
   "bank": {
     "tlUsd": 212859.78,
@@ -23,7 +23,7 @@
     "tlUsd": 784.68,
     "total": 784.68
   },
-  "totalAssets": 4146543.6,
+  "totalAssets": 4142620.21,
   "payables": 2115356.31,
   "customerAdvances": {
     "total": 3000000,
@@ -37,7 +37,7 @@
     ]
   },
   "totalLiabilities": 5115356.31,
-  "netPosition": -968812.71,
+  "netPosition": -972736.1,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 676853.22,
@@ -80,10 +80,17 @@
       }
     ]
   },
-  "economicNet": -1645665.93,
+  "economicNet": -1649589.32,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
+      {
+        "name": "KDS TL",
+        "amount": 543,
+        "currency": "TL",
+        "origAmount": 27688,
+        "note": ""
+      },
       {
         "name": "GÜMÜŞ DONDURMA",
         "amount": 2141,
