@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T10:11:00.332460+03:00",
+  "lastUpdated": "2026-12-08T14:54:03.692804+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-07T17:25",
+  "sourceFileModified": "2026-12-08T14:03",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 51.097,
@@ -11,8 +11,8 @@
   "receivables": {
     "usd": 3369179.61,
     "euroUsd": 54.24,
-    "tlUsd": 73323.24,
-    "total": 3442557.1
+    "tlUsd": 70655.57,
+    "total": 3439889.43
   },
   "bank": {
     "tlUsd": 308828.88,
@@ -23,7 +23,7 @@
     "tlUsd": 782.82,
     "total": 782.82
   },
-  "totalAssets": 4014766.8,
+  "totalAssets": 4012099.13,
   "payables": 2119905.86,
   "customerAdvances": {
     "total": 3000000,
@@ -37,7 +37,7 @@
     ]
   },
   "totalLiabilities": 5119905.86,
-  "netPosition": -1105139.06,
+  "netPosition": -1107806.73,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 674814.32,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -1779953.37,
+  "economicNet": -1782621.04,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -89,6 +89,13 @@
         "amount": 542,
         "currency": "TL",
         "origAmount": 27688,
+        "note": ""
+      },
+      {
+        "name": "MEHMET ALİ",
+        "amount": 2668,
+        "currency": "TL",
+        "origAmount": 136310,
         "note": ""
       },
       {
