@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T17:21:18.973588+03:00",
+  "lastUpdated": "2026-12-10T11:38:22.142645+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-09T09:49",
+  "sourceFileModified": "2026-12-10T09:58",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 51.1461,
@@ -11,19 +11,19 @@
   "receivables": {
     "usd": 3531679.61,
     "euroUsd": 54.32,
-    "tlUsd": 48370.8,
-    "total": 3580104.73
+    "tlUsd": 102676.71,
+    "total": 3634410.65
   },
   "bank": {
-    "tlUsd": 244603.16,
-    "usd": 100098.00000000001,
-    "total": 344701.16
+    "tlUsd": 238512.0,
+    "usd": 386039.55000000005,
+    "total": 624551.55
   },
   "checks": {
     "tlUsd": 782.07,
     "total": 782.07
   },
-  "totalAssets": 3925587.97,
+  "totalAssets": 4259744.27,
   "payables": 2119910.13,
   "customerAdvances": {
     "total": 3000000,
@@ -37,7 +37,7 @@
     ]
   },
   "totalLiabilities": 5119910.13,
-  "netPosition": -1194322.16,
+  "netPosition": -860165.86,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 673987.66,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -1868309.82,
+  "economicNet": -1534153.52,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -92,24 +92,24 @@
         "note": ""
       },
       {
-        "name": "MEHMET ALİ",
-        "amount": 2665,
+        "name": "MENEKŞE GIDA",
+        "amount": 3613,
         "currency": "TL",
-        "origAmount": 136310,
+        "origAmount": 184776,
         "note": ""
       },
       {
-        "name": "MENEKŞE GIDA",
-        "amount": 2672,
+        "name": "MİZGÜN GIDA",
+        "amount": 4849,
         "currency": "TL",
-        "origAmount": 136683,
+        "origAmount": 247997,
         "note": ""
       },
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 21686,
+        "amount": 20416,
         "currency": "TL",
-        "origAmount": 1109138,
+        "origAmount": 1044189,
         "note": ""
       },
       {
@@ -138,13 +138,14 @@
       "currency": "USD"
     },
     {
-      "name": "EVERTRUST FOODS",
-      "amount": 146510,
-      "currency": "USD"
+      "name": "RADBAM DIŞ",
+      "amount": 118092,
+      "currency": "TL",
+      "origAmount": 6039967
     },
     {
-      "name": "HAI TRI",
-      "amount": 139432,
+      "name": "NAM SU",
+      "amount": 83279,
       "currency": "USD"
     }
   ],
