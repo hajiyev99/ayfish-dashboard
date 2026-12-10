@@ -1737,17 +1737,17 @@ async function getLiveFarmStats() {
 // EMBEDDED_MORTALITY_DATA is refreshed daily by farm_snapshot.py (same mechanism as
 // EMBEDDED_FINANCIAL_DATA) so the page renders offline / on file:// too.
 const EMBEDDED_MORTALITY_DATA = {
-  "lastUpdated": "2026-12-09T17:21:33.322825+03:00",
+  "lastUpdated": "2026-12-10T09:39:51.365470+03:00",
   "metric": "per10k",
   "metricLabel": "per 10,000 fish",
   "farms": {
     "etas": {
       "farm": "Elazig",
-      "date": "2026-12-06",
-      "total_fish": 1837720,
-      "total_kg": 650220,
-      "mortality": 8912,
-      "per10k": 48.49,
+      "date": "2026-12-09",
+      "total_fish": 1812525,
+      "total_kg": 648828,
+      "mortality": 25195,
+      "per10k": 139.0,
       "weightMeasuredPct": 0.0
     },
     "kark": {
@@ -3208,6 +3208,10 @@ const EMBEDDED_MORTALITY_DATA = {
     },
     {
       "date": "2026-12-09",
+      "etas_per10k": 139.0,
+      "etas_mort": 25195,
+      "etas_fish": 1812525,
+      "etas_kg": 648828,
       "kark_per10k": 4.9,
       "kark_mort": 296,
       "kark_fish": 604001,
@@ -3218,27 +3222,27 @@ const EMBEDDED_MORTALITY_DATA = {
     "etas": [
       {
         "system": "ETAS 1",
-        "fish": 620166,
-        "mort": 7138,
-        "per10k": 115.1
+        "fish": 602577,
+        "mort": 17589,
+        "per10k": 291.9
       },
       {
         "system": "ETAS 2",
-        "fish": 194619,
-        "mort": 49,
-        "per10k": 2.52
+        "fish": 194415,
+        "mort": 204,
+        "per10k": 10.49
       },
       {
         "system": "ETAS 4",
-        "fish": 590446,
-        "mort": 1156,
-        "per10k": 19.58
+        "fish": 584629,
+        "mort": 5817,
+        "per10k": 99.5
       },
       {
         "system": "ETAS 5",
-        "fish": 432489,
-        "mort": 569,
-        "per10k": 13.16
+        "fish": 430904,
+        "mort": 1585,
+        "per10k": 36.78
       }
     ],
     "kark": [
@@ -3272,33 +3276,33 @@ const EMBEDDED_MORTALITY_DATA = {
     "etas": [
       {
         "bucket": "0-200g",
-        "mort": 8294,
-        "fish": 1210612,
-        "per10k": 68.51
+        "mort": 23406,
+        "fish": 1187206,
+        "per10k": 197.15
       },
       {
         "bucket": "200-500g",
-        "mort": 406,
-        "fish": 308681,
-        "per10k": 13.15
+        "mort": 1131,
+        "fish": 307523,
+        "per10k": 36.78
       },
       {
         "bucket": "500-1000g",
-        "mort": 163,
-        "fish": 123808,
-        "per10k": 13.17
+        "mort": 454,
+        "fish": 123381,
+        "per10k": 36.8
       },
       {
         "bucket": "1500-2500g",
-        "mort": 42,
-        "fish": 168258,
-        "per10k": 2.5
+        "mort": 176,
+        "fish": 168072,
+        "per10k": 10.47
       },
       {
         "bucket": "2500-3500g",
-        "mort": 7,
-        "fish": 26361,
-        "per10k": 2.66
+        "mort": 28,
+        "fish": 26343,
+        "per10k": 10.63
       }
     ],
     "kark": [
