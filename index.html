@@ -1181,32 +1181,32 @@ function saveFinancialInputs() {
 // Embedded financial data (from günlük rapor — updated by Claude)
 // This allows the dashboard to work when opened as file:// (no server needed)
 const EMBEDDED_FINANCIAL_DATA = {
-  "lastUpdated": "2026-12-15T09:52:21.869608+03:00",
+  "lastUpdated": "2026-12-16T08:42:02.581457+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-14T16:57",
+  "sourceFileModified": "2026-12-15T15:50",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
-  "usdKur": 51.3073,
-  "euroUsd": 1.0766,
-  "eurKur": 55.2349,
-  "rateSource": "TCMB efektif satış (BanknoteSelling) 14.12.2026",
+  "usdKur": 51.3322,
+  "euroUsd": 1.0736,
+  "eurKur": 55.1116,
+  "rateSource": "TCMB efektif satış (BanknoteSelling) 15.12.2026",
   "receivables": {
-    "usd": 3452475.44,
-    "euroUsd": 53.83,
-    "tlUsd": 150679.07,
-    "total": 3603208.34
+    "usd": 4066131.29,
+    "euroUsd": 53.68,
+    "tlUsd": 120741.68,
+    "total": 4186926.65
   },
   "bank": {
-    "tlUsd": 191092.27,
-    "usd": 386039.55000000005,
-    "total": 577131.82
+    "tlUsd": 151649.14,
+    "usd": 382786.99000000005,
+    "total": 534436.13
   },
   "checks": {
-    "tlUsd": 779.62,
-    "total": 779.62
+    "tlUsd": 30643.53,
+    "total": 30643.53
   },
-  "totalAssets": 4181119.77,
-  "payables": 2123221.95,
+  "totalAssets": 4752006.31,
+  "payables": 2119926.26,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -1218,11 +1218,11 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "totalLiabilities": 5123221.95,
-  "netPosition": -942102.18,
+  "totalLiabilities": 5119926.26,
+  "netPosition": -367919.94,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
-    "appliedUsd": 671284.78,
+    "appliedUsd": 670868.79,
     "items": [
       {
         "name": "Gümüşdoğa $3M advance",
@@ -1250,7 +1250,7 @@ const EMBEDDED_FINANCIAL_DATA = {
       },
       {
         "name": "IRMAK NAKLİYE / ZİRAATBANK kredi (vade 26.02.2027)",
-        "amountUsd": 857577.77,
+        "amountUsd": 857161.78,
         "type": "obligation",
         "countedBy": null
       },
@@ -1262,20 +1262,20 @@ const EMBEDDED_FINANCIAL_DATA = {
       }
     ]
   },
-  "economicNet": -1613386.96,
+  "economicNet": -1038788.74,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
       {
         "name": "KDS TL",
-        "amount": 540,
+        "amount": 539,
         "currency": "TL",
         "origAmount": 27688,
         "note": ""
       },
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 15411,
+        "amount": 15403,
         "currency": "TL",
         "origAmount": 790690,
         "note": ""
@@ -1293,10 +1293,10 @@ const EMBEDDED_FINANCIAL_DATA = {
     "feedPayableUsd": 2059875,
     "advanceUsd": 3000000,
     "customerCreditUsd": 0,
-    "receivableUsd": 3046546,
-    "netOwedToGumusdogaUsd": 2013329,
+    "receivableUsd": 3660202,
+    "netOwedToGumusdogaUsd": 1399673,
     "yemAlisRunningBalanceUsd": 6796675,
-    "tallyDiffUsd": 4783345,
+    "tallyDiffUsd": 5397001,
     "settlement": "in fish, not cash"
   },
   "topReceivables": [
@@ -1307,9 +1307,9 @@ const EMBEDDED_FINANCIAL_DATA = {
     },
     {
       "name": "RADBAM DIŞ",
-      "amount": 117721,
+      "amount": 87800,
       "currency": "TL",
-      "origAmount": 6039967
+      "origAmount": 4506967
     },
     {
       "name": "NAM SU",
