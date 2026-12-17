@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-16T08:42:02.581457+03:00",
+  "lastUpdated": "2026-12-18T00:03:53.465748+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-15T15:50",
+  "sourceFileModified": "2026-12-17T09:10",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
-  "usdKur": 51.3322,
-  "euroUsd": 1.0736,
-  "eurKur": 55.1116,
-  "rateSource": "TCMB efektif satış (BanknoteSelling) 15.12.2026",
+  "usdKur": 51.3823,
+  "euroUsd": 1.0694,
+  "eurKur": 54.9457,
+  "rateSource": "TCMB efektif satış (BanknoteSelling) 17.12.2026",
   "receivables": {
-    "usd": 4066131.29,
-    "euroUsd": 53.68,
-    "tlUsd": 120741.68,
-    "total": 4186926.65
+    "usd": 4057097.41,
+    "euroUsd": 53.47,
+    "tlUsd": 135253.4,
+    "total": 4192404.28
   },
   "bank": {
-    "tlUsd": 151649.14,
-    "usd": 382786.99000000005,
-    "total": 534436.13
+    "tlUsd": 241807.45,
+    "usd": 286439.55000000005,
+    "total": 528247.0
   },
   "checks": {
-    "tlUsd": 30643.53,
-    "total": 30643.53
+    "tlUsd": 30613.65,
+    "total": 30613.65
   },
-  "totalAssets": 4752006.31,
-  "payables": 2119926.26,
+  "totalAssets": 4751264.93,
+  "payables": 2119930.58,
   "customerAdvances": {
     "total": 3000000,
     "items": [
@@ -36,11 +36,11 @@
       }
     ]
   },
-  "totalLiabilities": 5119926.26,
-  "netPosition": -367919.94,
+  "totalLiabilities": 5119930.58,
+  "netPosition": -368665.65,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
-    "appliedUsd": 670868.79,
+    "appliedUsd": 670033.02,
     "items": [
       {
         "name": "Gümüşdoğa $3M advance",
@@ -68,7 +68,7 @@
       },
       {
         "name": "IRMAK NAKLİYE / ZİRAATBANK kredi (vade 26.02.2027)",
-        "amountUsd": 857161.78,
+        "amountUsd": 856326.01,
         "type": "obligation",
         "countedBy": null
       },
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -1038788.74,
+  "economicNet": -1038698.67,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
@@ -93,9 +93,9 @@
       },
       {
         "name": "GÜMÜŞ DONDURMA",
-        "amount": 15403,
+        "amount": 10754,
         "currency": "TL",
-        "origAmount": 790690,
+        "origAmount": 552570,
         "note": ""
       },
       {
@@ -120,19 +120,19 @@
   "topReceivables": [
     {
       "name": "POLİTEK İNŞ.AMB.GID.VE",
-      "amount": 300673,
+      "amount": 148753,
+      "currency": "USD"
+    },
+    {
+      "name": "PAKYÜREK TARIM",
+      "amount": 146560,
       "currency": "USD"
     },
     {
       "name": "RADBAM DIŞ",
-      "amount": 87800,
+      "amount": 79930,
       "currency": "TL",
-      "origAmount": 4506967
-    },
-    {
-      "name": "NAM SU",
-      "amount": 83279,
-      "currency": "USD"
+      "origAmount": 4106967
     }
   ],
   "topPayables": [
