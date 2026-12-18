@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-18T02:27:41.848179+03:00",
+  "lastUpdated": "2026-12-18T10:13:43.863768+03:00",
   "sourceFile": "Personal finance/2026 GÜNLÜK RAPOR v5.xlsx",
-  "sourceFileModified": "2026-12-17T13:49",
+  "sourceFileModified": "2026-12-18T09:57",
   "sourceDataAgeDays": 0,
   "sourceStale": false,
   "usdKur": 51.3823,
@@ -9,10 +9,10 @@
   "eurKur": 54.9457,
   "rateSource": "TCMB efektif satış (BanknoteSelling) 17.12.2026",
   "receivables": {
-    "usd": 4057097.41,
+    "usd": 4063697.41,
     "euroUsd": 53.47,
     "tlUsd": 135253.4,
-    "total": 4192404.28
+    "total": 4199004.28
   },
   "bank": {
     "tlUsd": 241807.45,
@@ -23,7 +23,7 @@
     "tlUsd": 30613.65,
     "total": 30613.65
   },
-  "totalAssets": 4751264.93,
+  "totalAssets": 4757864.93,
   "payables": 2119930.58,
   "customerAdvances": {
     "total": 3000000,
@@ -37,7 +37,7 @@
     ]
   },
   "totalLiabilities": 5119930.58,
-  "netPosition": -368665.65,
+  "netPosition": -362065.65,
   "offReportAdjustments": {
     "_note": "from financial_adjustments.json; items without countedBy are applied to economicNet (obligation > 0, asset < 0)",
     "appliedUsd": 670033.02,
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "economicNet": -1038698.67,
+  "economicNet": -1032098.67,
   "customerCredits": {
     "_note": "negative customer-row balances (already inside receivables.usd — not added to liabilities)",
     "items": [
